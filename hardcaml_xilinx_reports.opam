@@ -12,17 +12,17 @@ build: [
 ]
 depends: [
   "ocaml" {>= "5.5.0"}
-  "async"
-  "base"
-  "core"
-  "core_unix"
-  "hardcaml"
-  "jane_rope"
-  "ppx_hardcaml"
-  "ppx_jane"
-  "stdio"
-  "textutils"
-  "dune"         {>= "3.17.0"}
+  "async" {>= "v0.18~" & < "v0.19~"}
+  "base" {>= "v0.18~" & < "v0.19~"}
+  "core" {>= "v0.18~" & < "v0.19~"}
+  "core_unix" {>= "v0.18~" & < "v0.19~"}
+  "hardcaml" {>= "v0.18~" & < "v0.19~"}
+  "jane_rope" {>= "v0.18~" & < "v0.19~"}
+  "ppx_hardcaml" {>= "v0.18~" & < "v0.19~"}
+  "ppx_jane" {>= "v0.18~" & < "v0.19~"}
+  "stdio" {>= "v0.18~" & < "v0.19~"}
+  "textutils" {>= "v0.18~" & < "v0.19~"}
+  "dune" {>= "3.17.0"}
 ]
 available: arch != "x86_32"
 synopsis: "Hardcaml Xilinx Reports"
